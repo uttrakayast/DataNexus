@@ -1,3 +1,70 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "q3-marketing",
+      "description": "Marketing strategy presentation slide",
+      "imageUrl": "https://images.unsplash.com/photo-1758691736498-422201cc57da?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxwcmVzZW50YXRpb24lMjBjaGFydHxlbnwwfHx8fDE3NjMyNjk5NjZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "presentation chart"
+    },
+    {
+      "id": "financial-report",
+      "description": "Cover of a financial report document",
+      "imageUrl": "https://images.unsplash.com/photo-1611079830811-865ff4428d17?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxkb2N1bWVudCUyMHJlcG9ydHxlbnwwfHx8fDE3NjMyMDYzMzZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "document report"
+    },
+    {
+      "id": "api-docs",
+      "description": "Snippet of code from API documentation",
+      "imageUrl": "https://images.unsplash.com/photo-1557324232-b8917d3c3dcb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxjb2RlJTIwY29tcHV0ZXJ8ZW58MHx8fHwxNzYzMjY5OTY2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "code computer"
+    },
+    {
+      "id": "handbook",
+      "description": "Page from an employee handbook",
+      "imageUrl": "https://images.unsplash.com/photo-1515118058350-d72d92dd5140?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxib29rJTIwb3BlbnxlbnwwfHx8fDE3NjMyMDg2NjJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "book open"
+    },
+    {
+      "id": "social-media",
+      "description": "Collection of social media graphic assets",
+      "imageUrl": "https://images.unsplash.com/photo-1683721003111-070bcc053d8b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxzb2NpYWwlMjBtZWRpYXxlbnwwfHx8fDE3NjMyNjczNDd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "social media"
+    },
+    {
+      "id": "spreadsheet",
+      "description": "A spreadsheet with charts and data",
+      "imageUrl": "https://images.unsplash.com/photo-1666537072206-6a7a01ecb7d9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8c3ByZWFkc2hlZXQlMjBjaGFydHxlbnwwfHx8fDE3NjMxNjM5NzJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "spreadsheet chart"
+    },
+    {
+      "id": "legal-document",
+      "description": "A formal legal document with a seal",
+      "imageUrl": "https://images.unsplash.com/photo-1676312389476-fe01e238b422?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxkb2N1bWVudCUyMHNpZ25hdHVyZXxlbnwwfHx8fDE3NjMyNjk5NjZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "document signature"
+    },
+    {
+      "id": "onboarding",
+      "description": "Welcome slide from an onboarding presentation",
+      "imageUrl": "https://images.unsplash.com/photo-1592147164960-236b56dd18e0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHx3ZWxjb21lJTIwcHJlc2VudGF0aW9ufGVufDB8fHx8MTc2MzI2OTk2Nnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "welcome presentation"
+    },
+    {
+      "id": "analysis-chart",
+      "description": "Chart from a competitive analysis report",
+      "imageUrl": "https://images.unsplash.com/photo-1762427354251-f008b64dbc32?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxhbmFseXNpcyUyMGNoYXJ0fGVufDB8fHx8MTc2MzIyMjAxOXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "analysis chart"
+    },
+    {
+      "id": "design-system",
+      "description": "Components from a UI/UX design system",
+      "imageUrl": "https://images.unsplash.com/photo-1752443560089-d9e99bc74049?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxkZXNpZ24lMjBjb21wb25lbnRzfGVufDB8fHx8MTc2MzI2OTk2Nnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "design components"
+    },
+    {
+      "id": "user-avatar",
+      "description": "User avatar",
+      "imageUrl": "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxwZXJzb24lMjBwb3J0cmFpdHxlbnwwfHx8fDE3NjMyNTYwOTF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "person portrait"
+    }
+  ]
 }
